@@ -1,1 +1,0 @@
-# Simple Portfolio\n\nA minimal portfolio website built with React and Vite.\n\n## Development\n\n```bash\nnpm install\nnpm run dev\n```\n\n## Build\n\n```bash\nnpm run build\n```\n\nThe production files are output to the `dist` directory.\n\n## Deploy\n\nThe project includes a `vercel.json` configuration for easy deployment to Vercel.\n
